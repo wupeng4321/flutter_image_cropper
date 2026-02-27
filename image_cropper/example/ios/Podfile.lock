@@ -2,10 +2,10 @@ PODS:
   - Flutter (1.0.0)
   - image_cropper (0.0.4):
     - Flutter
-    - TOCropViewController (~> 2.7.4)
+    - TOCropViewController (~> 3.1.1)
   - image_picker_ios (0.0.1):
     - Flutter
-  - TOCropViewController (2.7.4)
+  - TOCropViewController (3.1.1)
 
 DEPENDENCIES:
   - Flutter (from `Flutter`)
